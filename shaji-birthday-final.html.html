@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#10091c"><title>Happy Birthday Shaji</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--gold:#f5d18b;--pink:#ff83bd;--bg:#10091c}*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 50% 0%,#462054,#10091c 60%,#090611);color:#fff8ff;font-family:'DM Sans',sans-serif}
+.screen{min-height:100svh;display:none;align-items:center;justify-content:center;text-align:center;padding:24px;overflow:hidden}.screen.active{display:flex;animation:in .6s ease}@keyframes in{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.inner{width:min(950px,100%)}h1,h2,.fancy{font-family:'Playfair Display',serif}h1{font-size:clamp(48px,10vw,100px);line-height:1.05}h2{font-size:clamp(34px,7vw,62px)}p{line-height:1.8;color:#e5d8ed}.gold{color:var(--gold)}.pink{color:var(--pink)}.kicker{font-size:11px;letter-spacing:4px;text-transform:uppercase;color:var(--gold);font-weight:bold}
+button{font:inherit}.btn{padding:14px 25px;border-radius:40px;border:1px solid var(--gold);background:linear-gradient(120deg,#ffe5ae,#e8b86e);color:#28152c;font-weight:800;cursor:pointer;margin:8px}.alt{background:transparent;color:white;border-color:#ffffff66}
+.panel{background:#170f25dd;border:1px solid #ffffff22;border-radius:26px;padding:25px;box-shadow:0 25px 80px #0008}
+.balloon-scene{height:390px;max-width:700px;margin:20px auto;position:relative;background:#1a1028;border:1px solid #ffffff22;border-radius:25px;overflow:hidden}
+.balloon{position:absolute;top:23%;left:calc(50% - 55px);width:110px;height:140px;border-radius:50%;background:radial-gradient(circle at 30% 25%,#ffd2e9,#ff65ad 45%,#a72b79);box-shadow:0 0 40px #ff68b555}
+.balloon:after{content:'';position:absolute;bottom:-10px;left:47px;border-left:8px solid transparent;border-right:8px solid transparent;border-top:13px solid #bd2e83}
+.string{position:absolute;top:calc(23% + 140px);left:50%;height:80px;border-left:1px solid white}.arrow{position:absolute;left:15%;top:44%;font-size:46px}.rocket{position:absolute;left:50%;top:24%;font-size:48px;opacity:0;transform:rotate(35deg)}.rocket.fly{opacity:1;animation:rocket 1.4s forwards}@keyframes rocket{to{left:82%;top:15%}}.pop{animation:pop .3s forwards}@keyframes pop{to{transform:scale(1.8);opacity:0}}
+.patharea{height:230px;position:relative;margin:20px auto}.path{position:absolute;left:8%;right:8%;top:55%;border-top:4px dotted var(--gold)}.boy,.girl{position:absolute;top:25%;font-size:58px}.boy{left:2%}.girl{right:2%}.person{position:absolute;top:75%;font-size:12px}.blabel{left:0}.glabel{right:0}.car{position:absolute;left:9%;top:39%;font-size:43px;transition:left 3.2s linear;transform:scaleX(-1)}
+.letter{font-size:78px;cursor:pointer;animation:bob 1.4s infinite}@keyframes bob{50%{transform:translateY(-10px)}}
+.count{font-size:clamp(80px,18vw,150px);font-weight:800;color:var(--gold)}.birthday{font-size:clamp(48px,10vw,100px);font-weight:800;line-height:1.12;text-shadow:0 0 35px #ff70bb88}.birthday span{display:block;color:var(--gold)}
+.memories{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:25px 0}.memory{border:1px solid #e8c78c88;border-radius:18px;overflow:hidden;background:#21152e}.memory img{width:100%;height:clamp(180px,30vw,320px);object-fit:cover;display:block}.memory span{display:block;padding:12px;color:var(--gold)}
+.cakestage{height:380px;display:grid;place-items:center}.cake{position:relative;width:250px;height:230px;cursor:pointer;filter:drop-shadow(0 20px 24px #0009)}.tier{position:absolute;left:50%;transform:translateX(-50%);border-radius:14px 14px 22px 22px;background:linear-gradient(90deg,#7d3e77,#e6a7c7 30%,#ffe0d2 52%,#a85c91);box-shadow:inset 0 -12px #642f5d55}.tier:before{content:'';position:absolute;top:-11px;left:0;right:0;height:23px;border-radius:50%;background:#f8dce5}.t1{width:250px;height:84px;bottom:0}.t2{width:185px;height:68px;bottom:68px}.t3{width:125px;height:55px;bottom:125px}.candle{position:absolute;bottom:178px;left:calc(50% - 5px);height:54px;width:10px;background:repeating-linear-gradient(135deg,#fff0d4 0 7px,#d98bb8 7px 14px);border-radius:5px}.flame{position:absolute;top:-25px;left:-3px;width:16px;height:24px;background:radial-gradient(circle at 60% 65%,#fff8b2,#ffb34e 50%,#ff6548);border-radius:50% 50% 50% 0;transform:rotate(-45deg);box-shadow:0 0 22px #ffb34e;animation:flick .5s infinite alternate}@keyframes flick{to{transform:rotate(-42deg) scale(.82)}}.off .flame{display:none}
+.finalcard{max-width:700px;margin:20px auto;padding:25px;border:1px solid #e8c78c66;border-radius:22px;background:#1b1228}
+#effects{position:fixed;inset:0;pointer-events:none;z-index:10}.fall{position:fixed;top:-50px;animation:fall 4s linear forwards}@keyframes fall{to{transform:translateY(110vh) rotate(500deg);opacity:0}}
+@media(max-width:650px){.memories{grid-template-columns:1fr}.memory img{height:320px}.balloon-scene{height:360px}.boy,.girl{font-size:42px}}
+</style></head><body><div id="effects"></div>
+<section class="screen active" id="s1"><div class="inner"><div class="kicker">A tiny surprise is waiting</div><h1>Hey, Shaji! 🎈</h1><p>First, help this little balloon pop...</p><div class="balloon-scene"><div class="balloon" id="balloon"></div><div class="string" id="string"></div><div class="arrow" id="arrow">➶</div><div class="rocket" id="rocket">🚀</div></div><button class="btn" id="pop">POP THE BALLOON 🎯</button><p id="hint">Tap to begin the adventure.</p></div></section>
+<section class="screen" id="s2"><div class="inner"><div class="kicker">A little journey begins</div><h2>The journey to your surprise 🚗</h2><div class="panel"><p>The rocket has left a dotted road. Let's see where the car goes...</p><div class="patharea"><div class="path"></div><div class="boy">🧍🏻‍♂️</div><div class="girl">👩🏻</div><div class="person blabel">A friend</div><div class="person glabel">Shaji</div><div class="car" id="car">🚗</div></div><button class="btn" id="drive">START THE JOURNEY</button><p id="drivehint">A little surprise is on its way.</p></div></div></section>
+<section class="screen" id="s3"><div class="inner"><div class="kicker">Delivered with care</div><h2>A little letter for you</h2><p>Tap the envelope to open your surprise.</p><div class="letter" id="letter">💌</div></div></section>
+<section class="screen" id="s4"><div class="inner"><div class="kicker">Get ready...</div><div class="count" id="count">3</div><p>Something special is coming!</p></div></section>
+<section class="screen" id="s5"><div class="inner"><div class="kicker">Today is all about you</div><div class="birthday">HAPPY BIRTHDAY<span>SHAJI LOOSU 💗</span></div><p>May your day be full of laughter, happiness and lovely surprises!</p><button class="btn" id="toNo">NEXT ✨</button></div></section>
+<section class="screen" id="s6"><div class="inner"><div class="kicker">One tiny question 😄</div><h2>Ready for your memories?</h2><p id="notext">Not yet? That's okay... tap NO! 😂</p><button class="btn alt" id="no">NO 🙈</button><button class="btn" id="nextno" hidden>NEXT 💜</button></div></section>
+<section class="screen" id="s8"><div class="inner"><div class="kicker">Your birthday moment</div><h2>A cake made for you</h2><p>Tap the cake or candle to blow it out.</p><div class="cakestage"><div class="cake" id="cake"><div class="tier t1"></div><div class="tier t2"></div><div class="tier t3"></div><div class="candle"><div class="flame"></div></div></div></div><button class="btn" id="blow">BLOW THE CANDLE ✨</button></div></section>
+<section class="screen" id="s9"><div class="inner"><div class="kicker">A little wish, just for you</div><h2 class="gold">May all your wishes bloom 🌸</h2><div class="finalcard"><p>Happy Birthday, Shaji! Wishing you a year filled with good health, peaceful days, new adventures, success and endless reasons to smile. You are a wonderful friend and sister, and I hope life gives you back all the happiness you bring to the people around you. Stay blessed, stay happy, and keep shining just the way you are.</p><h2 class="pink">You deserve the very best! 💜</h2></div><button class="btn" id="finish">FINISH ✨</button></div></section>
+<section class="screen" id="s10"><div class="inner"><div class="kicker">The end of this little surprise</div><h1 class="gold">HAPPY BIRTHDAY<br><span class="pink">SHAJI! 🎂</span></h1><p>Keep smiling. Keep shining. Have the loveliest year ahead! 💗</p><button class="btn alt" onclick="location.reload()">WATCH AGAIN ↻</button></div></section>
+<script>
+
+// Sound effects are generated in the browser (no extra audio files required).
+let audioCtx;
+function audioReady(){
+  const AC=window.AudioContext||window.webkitAudioContext;
+  if(!AC)return null;
+  if(!audioCtx)audioCtx=new AC();
+  if(audioCtx.state==='suspended')audioCtx.resume();
+  return audioCtx;
+}
+function tone(freq, duration, type='sine', volume=0.12, endFreq=null, delay=0){
+  const c=audioReady(); if(!c)return;
+  const start=c.currentTime+delay, osc=c.createOscillator(), gain=c.createGain();
+  osc.type=type; osc.frequency.setValueAtTime(freq,start);
+  if(endFreq!==null)osc.frequency.exponentialRampToValueAtTime(Math.max(1,endFreq),start+duration);
+  gain.gain.setValueAtTime(0.0001,start);
+  gain.gain.exponentialRampToValueAtTime(volume,start+0.015);
+  gain.gain.exponentialRampToValueAtTime(0.0001,start+duration);
+  osc.connect(gain);gain.connect(c.destination);
+  osc.start(start);osc.stop(start+duration+0.03);
+}
+function noise(duration, volume=0.16, filterFreq=1400){
+  const c=audioReady();if(!c)return;
+  const length=Math.max(1,Math.floor(c.sampleRate*duration));
+  const buffer=c.createBuffer(1,length,c.sampleRate), data=buffer.getChannelData(0);
+  for(let i=0;i<length;i++)data[i]=Math.random()*2-1;
+  const source=c.createBufferSource(),filter=c.createBiquadFilter(),gain=c.createGain();
+  source.buffer=buffer;filter.type='lowpass';filter.frequency.value=filterFreq;
+  gain.gain.setValueAtTime(volume,c.currentTime);
+  gain.gain.exponentialRampToValueAtTime(0.001,c.currentTime+duration);
+  source.connect(filter);filter.connect(gain);gain.connect(c.destination);source.start();
+}
+function sfx(name){
+  switch(name){
+    case 'pop':
+      noise(0.075,0.34,4200);tone(260,0.16,'triangle',0.16,48,0.015);tone(1150,0.045,'sine',0.07,420,0.005);break;
+    case 'rocket':
+      noise(0.85,0.11,900);tone(150,0.9,'sawtooth',0.07,900);break;
+    case 'car': {
+      const c=audioReady(); if(!c)break;
+      const start=c.currentTime;
+      const engine=c.createOscillator(), engineGain=c.createGain(), filter=c.createBiquadFilter();
+      engine.type='sawtooth';engine.frequency.setValueAtTime(68,start);
+      engine.frequency.linearRampToValueAtTime(125,start+1.25);
+      engine.frequency.linearRampToValueAtTime(92,start+2.5);
+      engine.frequency.linearRampToValueAtTime(55,start+3.15);
+      filter.type='lowpass';filter.frequency.value=420;
+      engineGain.gain.setValueAtTime(0.0001,start);
+      engineGain.gain.linearRampToValueAtTime(0.045,start+0.12);
+      engineGain.gain.setValueAtTime(0.045,start+2.65);
+      engineGain.gain.exponentialRampToValueAtTime(0.0001,start+3.25);
+      engine.connect(filter);filter.connect(engineGain);engineGain.connect(c.destination);
+      engine.start(start);engine.stop(start+3.3);
+      // A clear two-note car horn as the car arrives.
+      [0,0.22].forEach((delay)=>{
+        const horn=c.createOscillator(), hg=c.createGain(), t=start+2.72+delay;
+        horn.type='square';horn.frequency.setValueAtTime(440,t);
+        horn.frequency.setValueAtTime(554,t+0.025);
+        hg.gain.setValueAtTime(0.0001,t);
+        hg.gain.linearRampToValueAtTime(0.055,t+0.025);
+        hg.gain.setValueAtTime(0.055,t+0.14);
+        hg.gain.exponentialRampToValueAtTime(0.0001,t+0.19);
+        horn.connect(hg);hg.connect(c.destination);horn.start(t);horn.stop(t+0.21);
+      });
+      break;
+    }
+    case 'letter':
+      tone(660,0.16,'sine',0.09);tone(880,0.22,'sine',0.08,null,0.13);break;
+    case 'count':
+      tone(520,0.18,'sine',0.09);break;
+    case 'birthday':
+      [523,659,784,1047].forEach((f,i)=>tone(f,0.38,'sine',0.075,null,i*0.12));break;
+    case 'click':
+      tone(740,0.055,'sine',0.035);break;
+    case 'blow':
+      noise(0.55,0.10,650);tone(420,0.35,'sine',0.08,180);break;
+    case 'sparkle':
+      [880,1175,1480,1760].forEach((f,i)=>tone(f,0.35,'sine',0.055,null,i*0.09));break;
+    case 'finish':
+      [523,659,784,1047,1318].forEach((f,i)=>tone(f,0.45,'triangle',0.065,null,i*0.13));break;
+  }
+}
+
+const $=id=>document.getElementById(id);function go(n){document.querySelectorAll('.screen').forEach(x=>x.classList.remove('active'));$('s'+n).classList.add('active');scrollTo(0,0)}
+function celebrate(){let layer=$('effects'),icons=['🎊','✨','🌸','💜','🎉','🌺'];for(let i=0;i<85;i++){let e=document.createElement('span');e.className='fall';e.textContent=icons[Math.random()*icons.length|0];e.style.left=Math.random()*100+'vw';e.style.animationDelay=Math.random()*1.2+'s';e.style.fontSize=(18+Math.random()*24)+'px';layer.appendChild(e);setTimeout(()=>e.remove(),5500)}}
+let popped=false;$('pop').onclick=()=>{if(!popped){popped=true;sfx('pop');setTimeout(()=>sfx('rocket'),180);$('balloon').classList.add('pop');$('string').hidden=true;$('arrow').hidden=true;$('rocket').classList.add('fly');$('hint').textContent='The rocket has launched! 🚀';$('pop').textContent='CONTINUE 🚀'}else go(2)};
+let drove=false;$('drive').onclick=()=>{if(!drove){drove=true;sfx('car');$('car').style.left='84%';$('drivehint').textContent='The car reached Shaji with a letter! 💌';$('drive').textContent='OPEN THE LETTER'}else go(3)};
+function letter(){sfx('letter');go(4);let c=3;$('count').textContent=c;let t=setInterval(()=>{c--;if(c>0){$('count').textContent=c;sfx('count');}else{clearInterval(t);sfx('birthday');$('count').textContent='✨';setTimeout(()=>go(5),350)}},1000)}$('letter').onclick=letter;
+$('toNo').onclick=()=>go(6);let clicks=0;$('no').onclick=()=>{clicks++;$('notext').textContent=['Hehe, one more time! 😂','Almost there... tap NO once more! 🙈','Okay, you win! Here is NEXT 💜'][Math.min(clicks-1,2)];if(clicks===3){$('nextno').hidden=false;$('no').disabled=true;$('no').textContent='NO (3/3)'}};$('nextno').onclick=()=>go(8);
+let blown=false;function blow(){if(blown)return;blown=true;sfx('blow');$('cake').classList.add('off');$('blow').textContent='YOUR WISH IS IN THE STARS 💫';celebrate();setTimeout(()=>go(9),4200)}$('blow').onclick=blow;$('cake').onclick=blow;$('finish').onclick=()=>{sfx('finish');celebrate();go(10)};
+
+document.querySelectorAll('button').forEach(button=>{
+  button.addEventListener('click',()=>sfx('click'));
+});
+document.querySelectorAll('.letter').forEach(item=>{
+  item.addEventListener('click',()=>sfx('letter'));
+});
+</script></body></html>
